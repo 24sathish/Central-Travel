@@ -1,0 +1,25 @@
+.carousel-item img{
+  object-fit: cover;
+  height: 500px;
+}
+.box img{
+  object-fit: cover;
+  height: 350px;
+}
+.col-md-4:hover{
+  box-shadow: 2px 2px 6px grey;
+  border-radius: 10px;
+}
+
+@media (max-width:768px) {
+  .sli img{
+  height: 250px;
+} 
+}
+@media (max-width:576px) {
+  .sli img{
+  height: 180px;
+} 
+}
+
+/*  */
